@@ -34,9 +34,21 @@ function embedVideoUrl(value: string): string | null {
         }
 
         if (url.hostname === "vimeo.com" || url.hostname.endsWith(".vimeo.com")) {
-            const id = url.pathname.split("/").filter(Boolean).at(-1);
+            const privateLink = url.pathname.match(/^\/(\d+)\/([a-f\d]+)\/?$/i);
+            const id = privateLink?.[1] ?? url.pathname.split("/").filter(Boolean).at(-1);
 
-            return id ? `https://player.vimeo.com/video/${id}` : null;
+            if (!id) {
+                return null;
+            }
+
+            const player = new URL(`https://player.vimeo.com/video/${id}`);
+            const hash = privateLink?.[2] ?? url.searchParams.get("h");
+
+            if (hash) {
+                player.searchParams.set("h", hash);
+            }
+
+            return player.href;
         }
     } catch {
         return null;
@@ -63,7 +75,7 @@ function MemberVideo({ title, value }: { title: string; value: string }) {
     }
 
     const separator = embedded.includes("?") ? "&" : "?";
-    const source = embedded.includes("youtube")
+    const source = embedded.startsWith("https://www.youtube-nocookie.com/")
         ? `${embedded}${separator}rel=0&modestbranding=1`
         : `${embedded}${separator}byline=0&color=ff2d20&title=0&transparent=1`;
 
