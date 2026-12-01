@@ -10,6 +10,8 @@ use App\Data\Editorial\KnowledgeData;
 use App\Data\Editorial\PodcastData;
 
 test('editorial index queries execute against the real schema', function () {
+    $this->travelTo(now()->setDate(2026, 1, 1)->startOfDay());
+
     $repository = repository();
     $mapper = new EditorialDataMapper;
 
