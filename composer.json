@@ -6,6 +6,7 @@
     "require": {
         "php": "^8.4",
         "aryehraber/statamic-captcha": "^1.16",
+        "cboxdk/statamic-mcp": "^3.6",
         "inertiajs/inertia-laravel": "^3.3",
         "laravel/framework": "^13.0",
         "laravel/tinker": "^3.0",

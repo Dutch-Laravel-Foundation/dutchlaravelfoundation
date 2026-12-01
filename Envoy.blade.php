@@ -291,6 +291,9 @@
     validate_managed_link "$PREVIOUS_RELEASE/.env" "$BASE_PATH/.env"
     validate_managed_link "$PREVIOUS_RELEASE/storage/forms" "$BASE_PATH/forms"
     validate_managed_link "$PREVIOUS_RELEASE/users" "$BASE_PATH/users"
+    if [ -e "$PREVIOUS_RELEASE/storage/statamic-mcp" ] || [ -L "$PREVIOUS_RELEASE/storage/statamic-mcp" ]; then
+        validate_managed_link "$PREVIOUS_RELEASE/storage/statamic-mcp" "$BASE_PATH/statamic-mcp"
+    fi
 
     if [ -d "$PREVIOUS_RELEASE/.git" ]; then
         CURRENT_STATUS=$(
@@ -345,6 +348,8 @@
     ln -s "$BASE_PATH/.env" .env
     ln -s "$BASE_PATH/forms" storage/forms
     ln -s "$BASE_PATH/users" users
+    install -d -m 0700 "$BASE_PATH/statamic-mcp"
+    ln -s "$BASE_PATH/statamic-mcp" storage/statamic-mcp
 
     composer install \
         --no-dev \
