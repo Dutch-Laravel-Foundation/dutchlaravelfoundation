@@ -63,6 +63,7 @@ test('it links persistent state before composer hooks run', function () {
     assertAppearsBefore('ln -s "$BASE_PATH/.env" .env', 'composer install', $recipe);
     assertAppearsBefore('ln -s "$BASE_PATH/forms" storage/forms', 'composer install', $recipe);
     assertAppearsBefore('ln -s "$BASE_PATH/users" users', 'composer install', $recipe);
+    assertAppearsBefore('ln -s "$BASE_PATH/statamic-mcp" storage/statamic-mcp', 'composer install', $recipe);
 });
 test('it validates managed links before ignoring their git differences', function () {
     $recipe = recipe();

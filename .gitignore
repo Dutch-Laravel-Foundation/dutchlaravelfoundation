@@ -6,6 +6,7 @@
 /public/storage
 /public/build
 /public/vendor/statamic
+/public/vendor/statamic-mcp
 /vendor
 .env
 .env.backup
@@ -29,6 +30,7 @@ public/mix-manifest.json
 !/storage/form-submissions/*/
 !/storage/form-submissions/*/.gitignore
 /storage/statamic/glide/
+/storage/statamic-mcp
 /storage/app/og/
 
 # SQLite file created when DB_DATABASE=laravel is used with the sqlite driver
