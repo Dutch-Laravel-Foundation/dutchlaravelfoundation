@@ -743,3 +743,89 @@
         transition-duration: 0.01ms;
     }
 }
+
+/* Larabelles community partner banner (homepage, below hero) */
+.dlf-lb-banner {
+    border-bottom: 1px solid #ebe7e2;
+    background: #f4f2ef;
+}
+
+.dlf-lb-banner__inner {
+    display: grid;
+    width: min(100%, var(--dlf-max));
+    margin: 0 auto;
+    grid-template-columns: 200px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+    border-inline: 1px solid #ebe7e2;
+}
+
+.dlf-lb-banner__brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.dlf-lb-banner__logo {
+    display: block;
+    width: auto;
+    height: 30px;
+}
+
+.dlf-lb-banner__kicker {
+    margin: 0;
+    color: var(--dlf-red-text);
+}
+
+.dlf-lb-banner__text {
+    margin: 0;
+    color: #232228;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.35;
+    text-wrap: pretty;
+}
+
+.dlf-lb-banner__circle {
+    position: relative;
+    display: inline-block;
+}
+
+.dlf-lb-banner__circle::after {
+    position: absolute;
+    inset: -4px -10px;
+    border: 2px solid #b9b6f0;
+    border-radius: 50%;
+    content: "";
+    pointer-events: none;
+    transform: rotate(-3deg);
+}
+
+.dlf-lb-banner__accent {
+    color: #e8508a;
+}
+
+.dlf-lb-banner__cta {
+    height: 48px;
+}
+
+.dlf-lb-banner__cta .dlf-btn-face {
+    gap: 0.6em;
+}
+
+@media (max-width: 1023px) {
+    .dlf-lb-banner__inner {
+        grid-template-columns: 1fr;
+        justify-items: start;
+        gap: 20px;
+        padding: 32px 24px;
+        border-inline: 0;
+    }
+
+    .dlf-lb-banner__text {
+        font-size: 22px;
+    }
+}
