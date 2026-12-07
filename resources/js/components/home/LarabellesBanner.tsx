@@ -33,7 +33,7 @@ export function LarabellesBanner() {
                     shadow="red"
                     className="dlf-lb-banner__cta"
                 >
-                    Learn more <span aria-hidden="true">→</span>
+                    Lees meer
                 </DlfButtonLink>
             </div>
         </section>
