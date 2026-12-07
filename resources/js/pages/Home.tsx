@@ -3,6 +3,7 @@ import { ClientLogoWall } from "@/components/home/ClientLogoWall";
 import { CurrentCommunity } from "@/components/home/CurrentCommunity";
 import { HighlightedInsight } from "@/components/home/HighlightedInsight";
 import { HomeHero } from "@/components/home/HomeHero";
+import { LarabellesBanner } from "@/components/home/LarabellesBanner";
 import { PartnerMarquee } from "@/components/home/PartnerMarquee";
 
 type HomeProps = {
@@ -15,6 +16,7 @@ export default function Home({ page, home, site }: HomeProps) {
     return (
         <SiteLayout data={site} pageSlug={page.slug}>
             <HomeHero page={page} />
+            <LarabellesBanner />
 
             <main className="dlf-home-main dlf-rails" data-dlf-footer-cta-stage>
                 <CurrentCommunity
