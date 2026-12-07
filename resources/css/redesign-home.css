@@ -746,7 +746,7 @@
 
 /* Larabelles community partner banner (homepage, below hero) */
 .dlf-lb-banner {
-    border-bottom: 1px solid #e3ded7;
+    border-bottom: 1px solid #ebe7e2;
     background: #f4f2ef;
 }
 
@@ -758,7 +758,7 @@
     align-items: center;
     gap: 40px;
     padding: 40px;
-    border-inline: 1px solid #e3ded7;
+    border-inline: 1px solid #ebe7e2;
 }
 
 .dlf-lb-banner__brand {
