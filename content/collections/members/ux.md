@@ -18,9 +18,9 @@ city: Nijmegen
 website: ux.nl
 recruitment_website: ux.nl/werken-bij
 phone: '+31 (0)24 260 0000'
-updated_by: 56dfbdc8-dfe6-463c-8129-227705aace57
-updated_at: 1772523660
-logo: ux-logo.svg
+updated_by: 50ac328e-5084-4c6e-9551-2fb5bb9f3d88
+updated_at: 1797249784
+logo: favicon-ios.svg
 founding_partner: false
 member_type: bedrijf
 type: Bedrijf
