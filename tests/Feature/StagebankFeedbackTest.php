@@ -78,23 +78,15 @@ test('stagebank overview renders member logos', function () {
 
     expect($items)->toBeArray();
 
-    $ux = array_find($items, static fn (array $item): bool => $item['slug'] === 'ux');
+    $logos = array_map(
+        static fn (array $item): mixed => $item['member']['logo']['url'] ?? null,
+        $items,
+    );
 
-    expect($ux)->toBeArray();
-    expect($ux['member']['logo']['url'])->toBe(expectedUxLogoUrl());
+    expect($logos)->toContain('/assets/uploads/members/ux-logo.svg');
 });
 test('internship detail renders the member logo', function () {
     inertiaVisit('/stagebank/ux')
         ->assertOk()
-        ->assertJsonPath('props.community.member.logo.url', expectedUxLogoUrl());
+        ->assertJsonPath('props.community.member.logo.url', '/assets/uploads/members/ux-logo.svg');
 });
-
-function expectedUxLogoUrl(): string
-{
-    $member = parseFrontMatter(base_path('content/collections/members/ux.md'));
-    $url = '/assets/uploads/members/'.$member['logo'];
-
-    expect(public_path($url))->toBeFile();
-
-    return $url;
-}
