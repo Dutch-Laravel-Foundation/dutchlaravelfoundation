@@ -746,8 +746,9 @@
 
 /* Larabelles community partner banner (homepage, below hero) */
 .dlf-lb-banner {
-    border-bottom: 1px solid #ebe7e2;
-    background: #f4f2ef;
+    --dlf-red-text: #b91c1c;
+    background: var(--dlf-red-text);
+    color: #fff;
 }
 
 .dlf-lb-banner__inner {
@@ -758,7 +759,7 @@
     align-items: center;
     gap: 40px;
     padding: 40px;
-    border-inline: 1px solid #ebe7e2;
+    border-inline: 1px solid var(--dlf-divider-color);
 }
 
 .dlf-lb-banner__brand {
@@ -772,16 +773,16 @@
     display: block;
     width: auto;
     height: 30px;
+    filter: brightness(0) invert(1);
 }
 
 .dlf-lb-banner__kicker {
     margin: 0;
-    color: var(--dlf-red-text);
+    color: inherit;
 }
 
 .dlf-lb-banner__text {
     margin: 0;
-    color: #232228;
     font-family: "Playfair Display", Georgia, serif;
     font-size: 26px;
     font-weight: 700;
@@ -805,7 +806,7 @@
 }
 
 .dlf-lb-banner__accent {
-    color: #e8508a;
+    color: #ffd4e6;
 }
 
 .dlf-lb-banner__cta {
