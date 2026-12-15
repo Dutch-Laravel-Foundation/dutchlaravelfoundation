@@ -2,7 +2,10 @@ import { DlfButtonLink } from "@/components/ui/DlfButton";
 
 export function LarabellesBanner() {
     return (
-        <section className="dlf-lb-banner" aria-labelledby="lb-banner-heading">
+        <section
+            className="dlf-lb-banner dlf-divider-section dlf-divider-theme-inverse"
+            aria-labelledby="lb-banner-heading"
+        >
             <div className="dlf-lb-banner__inner">
                 <div className="dlf-lb-banner__brand">
                     <img
@@ -29,8 +32,8 @@ export function LarabellesBanner() {
                 </p>
                 <DlfButtonLink
                     href="/larabelles"
-                    face="red"
-                    shadow="red"
+                    face="white"
+                    shadow="white"
                     className="dlf-lb-banner__cta"
                 >
                     Lees meer
