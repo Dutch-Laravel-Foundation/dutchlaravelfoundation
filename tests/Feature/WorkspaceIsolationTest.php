@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
+use Statamic\Facades\Entry;
 
 it('uses isolated in-memory services regardless of local credentials', function () {
     expect(app()->environment())->toBe('testing');
@@ -26,4 +27,24 @@ it('renders HTML without dispatching page data to an inherited SSR endpoint', fu
     $this->get('/')->assertOk();
 
     Http::assertNothingSent();
+});
+
+it('writes Statamic content to a private copy instead of the shared content tree', function () {
+    config([
+        'cache.stores.response_cache_testing' => ['driver' => 'array'],
+        'responsecache.cache.store' => 'response_cache_testing',
+    ]);
+
+    $isolated = useIsolatedContent();
+
+    $entry = Entry::make()
+        ->collection('members')
+        ->slug('workspace-isolation-probe')
+        ->data(['title' => 'Workspace isolation probe']);
+    $entry->save();
+
+    expect($entry->path())->toStartWith($isolated.'/collections/members/')
+        ->and($entry->path())->toBeFile()
+        ->and(base_path('content/collections/members/workspace-isolation-probe.md'))->not->toBeFile()
+        ->and(Entry::find($entry->id())?->slug())->toBe('workspace-isolation-probe');
 });

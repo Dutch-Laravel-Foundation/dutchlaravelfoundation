@@ -5,32 +5,22 @@ declare(strict_types=1);
 use Statamic\Contracts\Entries\Entry as EntryContract;
 use Statamic\Facades\Entry;
 
-/** @var list<EntryContract> $created */
-$created = [];
-
 beforeEach(function (): void {
     config([
         'cache.stores.response_cache_testing' => ['driver' => 'array'],
         'responsecache.cache.store' => 'response_cache_testing',
     ]);
+
+    useIsolatedContent();
 });
 
-afterEach(function () use (&$created): void {
-    foreach (array_reverse($created) as $entry) {
-        Entry::find($entry->id())?->delete();
-    }
-
-    $created = [];
-});
-
-$make = function (string $collection, string $slug, array $data = [], bool $published = true) use (&$created): EntryContract {
+$make = function (string $collection, string $slug, array $data = [], bool $published = true): EntryContract {
     $entry = Entry::make()
         ->collection($collection)
         ->slug($slug)
         ->data(['title' => $slug, ...$data])
         ->published($published);
 
-    $created[] = $entry;
     $entry->save();
 
     return $entry;
