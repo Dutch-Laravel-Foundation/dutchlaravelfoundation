@@ -2,7 +2,9 @@
 
 declare(strict_types=1);
 
+use Illuminate\Support\Facades\File;
 use Illuminate\Testing\TestResponse;
+use Statamic\Facades\Stache;
 use Symfony\Component\Yaml\Yaml;
 use Tests\TestCase;
 
@@ -25,6 +27,40 @@ function inertiaHeaders(): array
 function inertiaVisit(string $uri): TestResponse
 {
     return test()->withHeaders(inertiaHeaders())->get($uri);
+}
+
+/**
+ * Point every Statamic Stache store that reads `content/` at a private copy.
+ *
+ * Tests that save or delete entries must call this first. Parallel test
+ * processes traverse the shared `content/` tree, so a fixture file written
+ * there and removed again can vanish mid-traversal in another process.
+ */
+function useIsolatedContent(): string
+{
+    $shared = base_path('content');
+    $token = getenv('TEST_TOKEN') ?: ($_SERVER['TEST_TOKEN'] ?? '0');
+    $isolated = sys_get_temp_dir().'/dlf-content-'.$token.'-'.bin2hex(random_bytes(4));
+
+    File::copyDirectory($shared, $isolated);
+
+    foreach (Stache::stores() as $key => $store) {
+        $directory = $store->directory();
+
+        if (! is_string($directory) || ! str_starts_with($directory, $shared.'/')) {
+            continue;
+        }
+
+        $relocated = $isolated.substr($directory, strlen($shared));
+        $store->directory($relocated);
+        config()->set("statamic.stache.stores.{$key}.directory", rtrim($relocated, '/'));
+    }
+
+    Stache::clear();
+
+    test()->beforeApplicationDestroyed(fn () => File::deleteDirectory($isolated));
+
+    return $isolated;
 }
 
 function parseFrontMatter(string $path): array
