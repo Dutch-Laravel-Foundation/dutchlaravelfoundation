@@ -1,0 +1,61 @@
+commit: 04b0f041b3bfff15ae28f44d96a117d79b1a04b6
+composer.lock sha256: fb6b9763f5a71c0f202f2d67e031e2365c7e6bf7206614f754df574587763523
+package-lock.json sha256: 9f4a5ca2b6de4dd5ff36c0ada0ab241feaf003fbadf3b1238aeee312639b545d
+$ php -d memory_limit=1G vendor/bin/pest --colors=never tests/Feature/StagebankFeedbackTest.php tests/Feature/InternshipPublicationTest.php tests/Feature/CommunityPagesTest.php tests/Feature/Content/Community/StatamicCommunityRepositoryTest.php tests/Unit/Content/Community tests/Feature/WorkspaceIsolationTest.php tests/Feature/PublicPagePerformanceTest.php
+
+
+   PASS  Tests\Feature\StagebankFeedbackTest
+  ✓ stagebank overview uses updated filter heading                       0.31s
+  ✓ internship detail uses updated apply button label                    0.15s
+  ✓ internship detail merges company information into the header         0.15s
+  ✓ internship tiles do not render duplicate company name line           0.01s
+  ✓ stagebank overview renders member logos                              0.32s
+  ✓ internship detail renders the member logo with ('alpha')             0.20s
+  ✓ internship detail renders the member logo with ('beta')              0.19s
+
+   PASS  Tests\Feature\InternshipPublicationTest
+  ✓ an internship without a member is saved unpublished                  0.09s
+  ✓ an internship of an unpublished member is saved unpublished          0.11s
+  ✓ an internship of a published member stays published                  0.11s
+  ✓ unpublishing a member unpublishes its internships                    0.11s
+  ✓ deleting a member unpublishes its internships                        0.12s
+
+   PASS  Tests\Feature\CommunityPagesTest
+  ✓ every community family is served by its inertia component            0.48s
+
+   PASS  Tests\Feature\Content\Community\StatamicCommunityRepositoryTest
+  ✓ App\Content\Community\StatamicCommunityRepository → it executes eve… 0.24s
+  ✓ App\Content\Community\StatamicCommunityRepository → it preserves co… 0.16s
+
+   PASS  Tests\Unit\Content\Community\CommunityDataMapperTest
+  ✓ App\Content\Community\CommunityDataMapper → it maps case index card… 0.01s
+  ✓ App\Content\Community\CommunityDataMapper → it maps sortable member… 0.01s
+  ✓ App\Content\Community\CommunityDataMapper → it maps stagebank intro… 0.01s
+  ✓ App\Content\Community\CommunityDataMapper → it returns null for mis… 0.01s
+
+   PASS  Tests\Unit\Content\Community\StatamicCommunityRepositoryTest
+  ✓ App\Content\Community\StatamicCommunityRepository → it fetches case… 0.01s
+  ✓ App\Content\Community\StatamicCommunityRepository → it fetches memb… 0.01s
+  ✓ App\Content\Community\StatamicCommunityRepository → it fetches stag… 0.02s
+
+   PASS  Tests\Feature\WorkspaceIsolationTest
+  ✓ it uses isolated in-memory services regardless of local credentials  0.01s
+  ✓ it renders HTML without dispatching page data to an inherited SSR e… 0.21s
+  ✓ it writes Statamic content to a private copy instead of the shared…  0.11s
+
+   PASS  Tests\Feature\PublicPagePerformanceTest
+  ✓ public responses use an isolated cache store                         0.02s
+  ✓ deployment warms the active release after health check               0.01s
+  ✓ shared layout keeps non critical third parties off the critical pat… 0.01s
+  ✓ shared layout exposes the environment before the tracking consent l… 0.22s
+  ✓ main entrypoint loads optional enhancements conditionally            0.02s
+  ✓ homepage serves a responsive modern hero image                       0.01s
+  ✓ shared footer uses sized lazy loaded badge images                    0.01s
+  ✓ homepage defers below the fold partner and client logos              0.02s
+  ✓ react page families keep modern image source contracts               0.01s
+
+  Tests:    34 passed (298 assertions)
+  Duration: 3.56s
+
+
+exit code: 0

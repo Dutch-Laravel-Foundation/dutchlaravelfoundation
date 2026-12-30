@@ -1,0 +1,52 @@
+commit: c1ae4ccc50dd1a49267d6bad744c5837418df6a7
+composer.lock sha256: cd94eb70d3942497436fa92c3ab6ee4fb6f9ce93ab74711572ea3d8656ec5a80
+package-lock.json sha256: 4677e8d10754365a4b92a1c4b3e5adae2636005292953993618b02a750a3dda1
+$ vendor/bin/pest --colors=never tests/Feature/StagebankFeedbackTest.php
+
+
+   FAIL  Tests\Feature\StagebankFeedbackTest
+  ✓ stagebank overview uses updated filter heading                       0.63s
+  ✓ internship detail uses updated apply button label                    0.34s
+  ✓ internship detail merges company information into the header         0.32s
+  ✓ internship tiles do not render duplicate company name line           0.01s
+  ⨯ stagebank overview renders member logos                              0.39s
+  ⨯ internship detail renders the member logo                            0.36s
+  ────────────────────────────────────────────────────────────────────────────
+   FAILED  Tests\Feature\StagebankFeedbackTest > stagebank overview renders…
+  Failed asserting that an array contains '/assets/uploads/members/ux-logo.svg'.
+
+  at tests/Feature/StagebankFeedbackTest.php:86
+     82▕         static fn (array $item): mixed => $item['member']['logo']['url'] ?? null,
+     83▕         $items,
+     84▕     );
+     85▕
+  ➜  86▕     expect($logos)->toContain('/assets/uploads/members/ux-logo.svg');
+     87▕ });
+     88▕ test('internship detail renders the member logo', function () {
+     89▕     inertiaVisit('/stagebank/ux')
+     90▕         ->assertOk()
+
+  1   tests/Feature/StagebankFeedbackTest.php:86
+
+  ────────────────────────────────────────────────────────────────────────────
+   FAILED  Tests\Feature\StagebankFeedbackTest > internship detail renders t…
+  Failed asserting that two strings are identical.
+  -'/assets/uploads/members/ux-logo.svg'
+  +'/assets/uploads/members/favicon-ios.svg'
+
+
+  at tests/Feature/StagebankFeedbackTest.php:91
+     87▕ });
+     88▕ test('internship detail renders the member logo', function () {
+     89▕     inertiaVisit('/stagebank/ux')
+     90▕         ->assertOk()
+  ➜  91▕         ->assertJsonPath('props.community.member.logo.url', '/assets/uploads/members/ux-logo.svg');
+     92▕ });
+     93▕
+
+
+  Tests:    2 failed, 4 passed (32 assertions)
+  Duration: 2.10s
+
+
+exit code: 1

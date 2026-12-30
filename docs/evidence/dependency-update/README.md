@@ -1,6 +1,6 @@
 # Dependency update: evidence
 
-Results for the dependency update in `6c89a1eed1be264b8d1a40f1d8a407950de23697`, compared with its base on main, `c1ae4ccc50dd1a49267d6bad744c5837418df6a7`. Recorded on 2026-12-30. The commit that adds this folder changes nothing else, so the results apply to it too.
+Results for the dependency update in `6c89a1eed1be264b8d1a40f1d8a407950de23697`, compared with its base on main, `c1ae4ccc50dd1a49267d6bad744c5837418df6a7`. Recorded on 2026-12-30. Later commits on the branch change only this folder and `tests/Feature/StagebankFeedbackTest.php`, so these results still apply to the application and both lockfiles.
 
 - [Version changes](versions.md): every changed Composer and npm package.
 - [Advisories](advisories.md): every advisory the update fixes.
@@ -23,7 +23,28 @@ Each commit was extracted with `git archive` into an empty directory with `.env.
 | `composer lint` | [exit 0](logs/main/pint.txt) | [exit 0](logs/updated/pint.txt) |
 | `composer audit:dependencies` | exit 1, [advisories](advisories.md) | [exit 0](logs/updated/audit.txt) |
 
-The full Pest suite was not run here, because the task policy does not allow it. The `tests` job in CI runs it.
+### Full Pest suite
+
+The task policy does not allow a local full run, so the unfiltered result comes from the `tests` job in GitHub Actions. The requester supplied the results below. They could not be opened from the task instance, where `gh` is disabled.
+
+| Tree | Passed | Failed | Job |
+| --- | --- | --- | --- |
+| Test merge of `f7dd809cd199a9f8961aae7f2026b0c453c20097` with main `c1ae4ccc50dd1a49267d6bad744c5837418df6a7` | 300 | 2 | [163476466011](https://github.com/Dutch-Laravel-Foundation/dutchlaravelfoundation/actions/runs/52812174755/job/163476466011) |
+| Main `c1ae4ccc50dd1a49267d6bad744c5837418df6a7` | 300 | 2 | [161913955534](https://github.com/Dutch-Laravel-Foundation/dutchlaravelfoundation/actions/runs/52349715978/job/161913955534) |
+
+The same two tests fail on both, so the dependency update caused no failure in the full suite. The `quality` and `audit` jobs passed on both.
+
+Both failures are in StagebankFeedbackTest: "stagebank overview renders member logos" and "internship detail renders the member logo". They expected `ux-logo.svg`, but the UX member entry declares `favicon-ios.svg`. That asset exists and the page serves it, so the tests were wrong and the application was right.
+
+Commit `04b0f041b3bfff15ae28f44d96a117d79b1a04b6` fixes them. Both tests now use two synthetic members with different logos in an isolated copy of the content, and check the exact member and logo in the list and on the detail page. They fail when the mapper drops the logo or a member has the wrong one. No editorial content changed.
+
+| Clean checkout | Result |
+| --- | --- |
+| Main, StagebankFeedbackTest | [2 failed, 4 passed](logs/stagebank-fix/main.txt) |
+| `04b0f04`, StagebankFeedbackTest and the related internship, community, isolation and performance tests, run sequentially | [34 passed](logs/stagebank-fix/fixed.txt) |
+| `04b0f04`, `composer lint` and `composer analyse` | [exit 0](logs/stagebank-fix/pint.txt), [exit 0](logs/stagebank-fix/phpstan.txt) |
+
+The CI run on the commit with this fix had not started when this was written. Its `tests` job gives the final full-suite result.
 
 ### Differences from main
 
