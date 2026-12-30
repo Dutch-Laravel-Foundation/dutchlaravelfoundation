@@ -3,6 +3,8 @@
 declare(strict_types=1);
 
 use App\Content\Community\CommunityRepository;
+use Illuminate\Support\Facades\Storage;
+use Statamic\Facades\Entry;
 
 test('stagebank overview uses updated filter heading', function () {
     $response = inertiaVisit('/stagebank');
@@ -70,6 +72,8 @@ test('internship tiles do not render duplicate company name line', function () {
     $this->assertStringNotContainsString('dlf-member-card__name">{member.title}', $internshipCard);
 });
 test('stagebank overview renders member logos', function () {
+    createInternshipsWithSyntheticLogos();
+
     $response = inertiaVisit('/stagebank');
 
     $response->assertOk();
@@ -78,15 +82,56 @@ test('stagebank overview renders member logos', function () {
 
     expect($items)->toBeArray();
 
-    $logos = array_map(
-        static fn (array $item): mixed => $item['member']['logo']['url'] ?? null,
-        $items,
-    );
+    $internships = array_column($items, null, 'slug');
 
-    expect($logos)->toContain('/assets/uploads/members/ux-logo.svg');
+    expect($internships['test-internship-alpha']['member']['slug'])->toBe('test-agency-alpha')
+        ->and($internships['test-internship-alpha']['member']['logo']['url'])->toBe('/assets/uploads/members/test-logo-alpha.svg')
+        ->and($internships['test-internship-beta']['member']['slug'])->toBe('test-agency-beta')
+        ->and($internships['test-internship-beta']['member']['logo']['url'])->toBe('/assets/uploads/members/test-logo-beta.svg');
 });
-test('internship detail renders the member logo', function () {
-    inertiaVisit('/stagebank/ux')
+test('internship detail renders the member logo', function (string $name) {
+    createInternshipsWithSyntheticLogos();
+
+    inertiaVisit("/stagebank/test-internship-{$name}")
         ->assertOk()
-        ->assertJsonPath('props.community.member.logo.url', '/assets/uploads/members/ux-logo.svg');
-});
+        ->assertJsonPath('props.community.member.slug', "test-agency-{$name}")
+        ->assertJsonPath('props.community.member.logo.url', "/assets/uploads/members/test-logo-{$name}.svg");
+})->with(['alpha', 'beta']);
+
+/**
+ * Two members with different logos, so a logo mapped to the wrong member fails.
+ * Editors can change the logos in `content/`, so the tests do not depend on them.
+ */
+function createInternshipsWithSyntheticLogos(): void
+{
+    config([
+        'cache.stores.response_cache_testing' => ['driver' => 'array'],
+        'responsecache.cache.store' => 'response_cache_testing',
+    ]);
+
+    // The isolated copy is deleted after the test, and the logos with it.
+    config(['filesystems.disks.members.root' => useIsolatedContent().'/uploads/members']);
+    Storage::forgetDisk('members');
+
+    // Statamic caches the file list of the disk, so add every logo before saving entries.
+    foreach (['alpha', 'beta'] as $name) {
+        Storage::disk('members')->put(
+            "test-logo-{$name}.svg",
+            '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="10"/>',
+        );
+    }
+
+    foreach (['alpha', 'beta'] as $name) {
+        $member = Entry::make()
+            ->collection('members')
+            ->slug("test-agency-{$name}")
+            ->data(['title' => "Test Agency {$name}", 'logo' => "test-logo-{$name}.svg"]);
+        $member->save();
+
+        Entry::make()
+            ->collection('internships')
+            ->slug("test-internship-{$name}")
+            ->data(['title' => "Test internship {$name}", 'member' => $member->id()])
+            ->save();
+    }
+}
