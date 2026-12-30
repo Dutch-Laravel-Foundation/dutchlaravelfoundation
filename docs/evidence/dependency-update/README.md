@@ -44,7 +44,7 @@ Commit `04b0f041b3bfff15ae28f44d96a117d79b1a04b6` fixes them. Both tests now use
 | `04b0f04`, StagebankFeedbackTest and the related internship, community, isolation and performance tests, run sequentially | [34 passed](logs/stagebank-fix/fixed.txt) |
 | `04b0f04`, `composer lint` and `composer analyse` | [exit 0](logs/stagebank-fix/pint.txt), [exit 0](logs/stagebank-fix/phpstan.txt) |
 
-The CI run on the commit with this fix had not started when this was written. Its `tests` job gives the final full-suite result.
+**Final result with the fix: 303 passed, 0 failed (3482 assertions).** The [`tests` job 163655895010](https://github.com/Dutch-Laravel-Foundation/dutchlaravelfoundation/actions/runs/52865015117/job/163655895010) in GitHub Actions ran the unfiltered `vendor/bin/pest --parallel --processes=4 --compact` on `82a497c`, the test merge of `8c7da747f32141fe4ab21caff42eaae6a109170a` into main `c1ae4ccc50dd1a49267d6bad744c5837418df6a7`. The `quality` and `audit` jobs in the same run also succeeded. Main had 300 passed and 2 failed. Both failures are fixed, and the extra test comes from checking the detail page for two members instead of one. The coordinator verified this result in GitHub Actions. The commit that adds this paragraph changes only this file, so the application, tests, configuration and both lockfiles are the ones CI tested.
 
 ### Differences from main
 
