@@ -1,0 +1,692 @@
+{
+  "base": "http://localhost:8080",
+  "chrome": "HeadlessChrome/157.0.8103.78",
+  "laravel": "\"version\":\"13.40.0\"",
+  "assets": [
+    "build/assets/tailwind-DphTDduk.css",
+    "build/assets/app-6NLGu-Jd.js"
+  ],
+  "routes": {
+    "desktop /lid-worden": {
+      "viewport": "1440x900",
+      "document": {
+        "url": "http://localhost:8080/lid-worden",
+        "status": 200,
+        "csp": "default-src 'self';base-uri 'self';form-action 'self';frame-ancestors 'self';object-src 'none';font-src 'self' data:;media-src 'self';manifest-src 'self';script-src 'self' https://www.googletagmanager.com https://cdn.leadinfo.net https://cdn.ldnfrpl.com https://snap.licdn.com https://challenges.cloudflare.com https://app.vragen.ai https://dlf.vragen.ai 'nonce-…';style-src 'self' https://dlf.vragen.ai 'nonce-…';style-src-attr 'unsafe-inline';img-src 'self' data: blob: https://www.googletagmanager.com https://www.google-analytics.com https://*.ads.linkedin.com https://app.vragen.ai https://dlf.vragen.ai https://i.ytimg.com;connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com https://api.leadinfo.com https://collector.leadinfo.net https://collector4.leadinfo.net https://cdn.ldnfrpl.com https://*.ads.linkedin.com https://app.vragen.ai https://dlf.vragen.ai;frame-src https://challenges.cloudflare.com https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com https://open.spotify.com;upgrade-insecure-requests"
+      },
+      "title": "Lid worden | Dutch Laravel Foundation",
+      "h1": "Word lid van de Dutch Laravel Foundation en geniet van veel voordelen",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "height": 5016,
+      "hydrated": true,
+      "brokenImages": [],
+      "pendingImages": 0,
+      "fonts": [
+        "JetBrains Mono Variable 100 800",
+        "Mulish Variable 200 1000"
+      ],
+      "fontErrors": [],
+      "stylesheets": 3,
+      "csp": [],
+      "hot": false,
+      "elements": 434,
+      "problems": [],
+      "net": {
+        "requests": 37,
+        "localByType": {
+          "Document": {
+            "total": 1,
+            "ok": 1
+          },
+          "Stylesheet": {
+            "total": 2,
+            "ok": 2
+          },
+          "Script": {
+            "total": 13,
+            "ok": 13
+          },
+          "Image": {
+            "total": 18,
+            "ok": 18
+          },
+          "Font": {
+            "total": 2,
+            "ok": 2
+          }
+        },
+        "stubbed": [
+          "https://challenges.cloudflare.com/turnstile/v0/api.js"
+        ],
+        "types": {
+          "Document": 1,
+          "Stylesheet": 2,
+          "Script": 14,
+          "Image": 18,
+          "Font": 2
+        },
+        "badLocal": [],
+        "external": [
+          {
+            "url": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+            "status": 200
+          }
+        ]
+      }
+    },
+    "desktop /": {
+      "viewport": "1440x900",
+      "document": {
+        "url": "http://localhost:8080/",
+        "status": 200,
+        "csp": "default-src 'self';base-uri 'self';form-action 'self';frame-ancestors 'self';object-src 'none';font-src 'self' data:;media-src 'self';manifest-src 'self';script-src 'self' https://www.googletagmanager.com https://cdn.leadinfo.net https://cdn.ldnfrpl.com https://snap.licdn.com https://challenges.cloudflare.com https://app.vragen.ai https://dlf.vragen.ai 'nonce-…';style-src 'self' https://dlf.vragen.ai 'nonce-…';style-src-attr 'unsafe-inline';img-src 'self' data: blob: https://www.googletagmanager.com https://www.google-analytics.com https://*.ads.linkedin.com https://app.vragen.ai https://dlf.vragen.ai https://i.ytimg.com;connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com https://api.leadinfo.com https://collector.leadinfo.net https://collector4.leadinfo.net https://cdn.ldnfrpl.com https://*.ads.linkedin.com https://app.vragen.ai https://dlf.vragen.ai;frame-src https://challenges.cloudflare.com https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com https://open.spotify.com;upgrade-insecure-requests"
+      },
+      "title": "Dutch Laravel Foundation | Laravel-community Nederland",
+      "h1": "De kennis- en brancheorganisatie voor Laravel developers",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "height": 3648,
+      "hydrated": true,
+      "brokenImages": [],
+      "pendingImages": 1,
+      "fonts": [
+        "JetBrains Mono Variable 100 800",
+        "Mulish Variable 200 1000",
+        "Playfair Display 700"
+      ],
+      "fontErrors": [],
+      "stylesheets": 3,
+      "csp": [],
+      "hot": false,
+      "elements": 414,
+      "problems": [],
+      "net": {
+        "requests": 54,
+        "localByType": {
+          "Document": {
+            "total": 1,
+            "ok": 1
+          },
+          "Stylesheet": {
+            "total": 2,
+            "ok": 2
+          },
+          "Script": {
+            "total": 5,
+            "ok": 5
+          },
+          "Image": {
+            "total": 42,
+            "ok": 42
+          },
+          "Font": {
+            "total": 3,
+            "ok": 3
+          }
+        },
+        "stubbed": [
+          "https://challenges.cloudflare.com/turnstile/v0/api.js"
+        ],
+        "types": {
+          "Document": 1,
+          "Stylesheet": 2,
+          "Script": 6,
+          "Image": 42,
+          "Font": 3
+        },
+        "badLocal": [],
+        "external": [
+          {
+            "url": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+            "status": 200
+          }
+        ]
+      }
+    },
+    "mobile /lid-worden": {
+      "viewport": "390x844",
+      "document": {
+        "url": "http://localhost:8080/lid-worden",
+        "status": 200,
+        "csp": "default-src 'self';base-uri 'self';form-action 'self';frame-ancestors 'self';object-src 'none';font-src 'self' data:;media-src 'self';manifest-src 'self';script-src 'self' https://www.googletagmanager.com https://cdn.leadinfo.net https://cdn.ldnfrpl.com https://snap.licdn.com https://challenges.cloudflare.com https://app.vragen.ai https://dlf.vragen.ai 'nonce-…';style-src 'self' https://dlf.vragen.ai 'nonce-…';style-src-attr 'unsafe-inline';img-src 'self' data: blob: https://www.googletagmanager.com https://www.google-analytics.com https://*.ads.linkedin.com https://app.vragen.ai https://dlf.vragen.ai https://i.ytimg.com;connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com https://api.leadinfo.com https://collector.leadinfo.net https://collector4.leadinfo.net https://cdn.ldnfrpl.com https://*.ads.linkedin.com https://app.vragen.ai https://dlf.vragen.ai;frame-src https://challenges.cloudflare.com https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com https://open.spotify.com;upgrade-insecure-requests"
+      },
+      "title": "Lid worden | Dutch Laravel Foundation",
+      "h1": "Word lid van de Dutch Laravel Foundation en geniet van veel voordelen",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "height": 7155,
+      "hydrated": true,
+      "brokenImages": [],
+      "pendingImages": 0,
+      "fonts": [
+        "JetBrains Mono Variable 100 800",
+        "Mulish Variable 200 1000"
+      ],
+      "fontErrors": [],
+      "stylesheets": 3,
+      "csp": [],
+      "hot": false,
+      "elements": 434,
+      "problems": [],
+      "net": {
+        "requests": 37,
+        "localByType": {
+          "Document": {
+            "total": 1,
+            "ok": 1
+          },
+          "Stylesheet": {
+            "total": 2,
+            "ok": 2
+          },
+          "Script": {
+            "total": 13,
+            "ok": 13
+          },
+          "Image": {
+            "total": 18,
+            "ok": 18
+          },
+          "Font": {
+            "total": 2,
+            "ok": 2
+          }
+        },
+        "stubbed": [
+          "https://challenges.cloudflare.com/turnstile/v0/api.js"
+        ],
+        "types": {
+          "Document": 1,
+          "Stylesheet": 2,
+          "Script": 14,
+          "Image": 18,
+          "Font": 2
+        },
+        "badLocal": [],
+        "external": [
+          {
+            "url": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+            "status": 200
+          }
+        ]
+      }
+    },
+    "mobile /": {
+      "viewport": "390x844",
+      "document": {
+        "url": "http://localhost:8080/",
+        "status": 200,
+        "csp": "default-src 'self';base-uri 'self';form-action 'self';frame-ancestors 'self';object-src 'none';font-src 'self' data:;media-src 'self';manifest-src 'self';script-src 'self' https://www.googletagmanager.com https://cdn.leadinfo.net https://cdn.ldnfrpl.com https://snap.licdn.com https://challenges.cloudflare.com https://app.vragen.ai https://dlf.vragen.ai 'nonce-…';style-src 'self' https://dlf.vragen.ai 'nonce-…';style-src-attr 'unsafe-inline';img-src 'self' data: blob: https://www.googletagmanager.com https://www.google-analytics.com https://*.ads.linkedin.com https://app.vragen.ai https://dlf.vragen.ai https://i.ytimg.com;connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com https://api.leadinfo.com https://collector.leadinfo.net https://collector4.leadinfo.net https://cdn.ldnfrpl.com https://*.ads.linkedin.com https://app.vragen.ai https://dlf.vragen.ai;frame-src https://challenges.cloudflare.com https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com https://open.spotify.com;upgrade-insecure-requests"
+      },
+      "title": "Dutch Laravel Foundation | Laravel-community Nederland",
+      "h1": "De kennis- en brancheorganisatie voor Laravel developers",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "height": 5625,
+      "hydrated": true,
+      "brokenImages": [],
+      "pendingImages": 0,
+      "fonts": [
+        "JetBrains Mono Variable 100 800",
+        "Mulish Variable 200 1000",
+        "Playfair Display 700"
+      ],
+      "fontErrors": [],
+      "stylesheets": 3,
+      "csp": [],
+      "hot": false,
+      "elements": 414,
+      "problems": [],
+      "net": {
+        "requests": 55,
+        "localByType": {
+          "Document": {
+            "total": 1,
+            "ok": 1
+          },
+          "Stylesheet": {
+            "total": 2,
+            "ok": 2
+          },
+          "Script": {
+            "total": 5,
+            "ok": 5
+          },
+          "Image": {
+            "total": 43,
+            "ok": 43
+          },
+          "Font": {
+            "total": 3,
+            "ok": 3
+          }
+        },
+        "stubbed": [
+          "https://challenges.cloudflare.com/turnstile/v0/api.js"
+        ],
+        "types": {
+          "Document": 1,
+          "Stylesheet": 2,
+          "Script": 6,
+          "Image": 43,
+          "Font": 3
+        },
+        "badLocal": [],
+        "external": [
+          {
+            "url": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+            "status": 200
+          }
+        ]
+      }
+    },
+    "desktop /agenda": {
+      "viewport": "1440x900",
+      "document": {
+        "url": "http://localhost:8080/agenda",
+        "status": 200,
+        "csp": "default-src 'self';base-uri 'self';form-action 'self';frame-ancestors 'self';object-src 'none';font-src 'self' data:;media-src 'self';manifest-src 'self';script-src 'self' https://www.googletagmanager.com https://cdn.leadinfo.net https://cdn.ldnfrpl.com https://snap.licdn.com https://challenges.cloudflare.com https://app.vragen.ai https://dlf.vragen.ai 'nonce-…';style-src 'self' https://dlf.vragen.ai 'nonce-…';style-src-attr 'unsafe-inline';img-src 'self' data: blob: https://www.googletagmanager.com https://www.google-analytics.com https://*.ads.linkedin.com https://app.vragen.ai https://dlf.vragen.ai https://i.ytimg.com;connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com https://api.leadinfo.com https://collector.leadinfo.net https://collector4.leadinfo.net https://cdn.ldnfrpl.com https://*.ads.linkedin.com https://app.vragen.ai https://dlf.vragen.ai;frame-src https://challenges.cloudflare.com https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com https://open.spotify.com;upgrade-insecure-requests"
+      },
+      "title": "Agenda | Dutch Laravel Foundation",
+      "h1": "Agenda",
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "height": 11613,
+      "hydrated": true,
+      "brokenImages": [],
+      "pendingImages": 0,
+      "fonts": [
+        "JetBrains Mono Variable 100 800",
+        "Mulish Variable 200 1000"
+      ],
+      "fontErrors": [],
+      "stylesheets": 3,
+      "csp": [],
+      "hot": false,
+      "elements": 624,
+      "problems": [],
+      "net": {
+        "requests": 44,
+        "localByType": {
+          "Document": {
+            "total": 1,
+            "ok": 1
+          },
+          "Stylesheet": {
+            "total": 2,
+            "ok": 2
+          },
+          "Script": {
+            "total": 9,
+            "ok": 9
+          },
+          "Image": {
+            "total": 27,
+            "ok": 27
+          },
+          "Font": {
+            "total": 2,
+            "ok": 2
+          },
+          "XHR": {
+            "total": 2,
+            "ok": 2
+          }
+        },
+        "stubbed": [
+          "https://challenges.cloudflare.com/turnstile/v0/api.js"
+        ],
+        "types": {
+          "Document": 1,
+          "Stylesheet": 2,
+          "Script": 10,
+          "Image": 27,
+          "Font": 2,
+          "XHR": 2
+        },
+        "badLocal": [],
+        "external": [
+          {
+            "url": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+            "status": 200
+          }
+        ]
+      }
+    },
+    "mobile /agenda": {
+      "viewport": "390x844",
+      "document": {
+        "url": "http://localhost:8080/agenda",
+        "status": 200,
+        "csp": "default-src 'self';base-uri 'self';form-action 'self';frame-ancestors 'self';object-src 'none';font-src 'self' data:;media-src 'self';manifest-src 'self';script-src 'self' https://www.googletagmanager.com https://cdn.leadinfo.net https://cdn.ldnfrpl.com https://snap.licdn.com https://challenges.cloudflare.com https://app.vragen.ai https://dlf.vragen.ai 'nonce-…';style-src 'self' https://dlf.vragen.ai 'nonce-…';style-src-attr 'unsafe-inline';img-src 'self' data: blob: https://www.googletagmanager.com https://www.google-analytics.com https://*.ads.linkedin.com https://app.vragen.ai https://dlf.vragen.ai https://i.ytimg.com;connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://region1.google-analytics.com https://api.leadinfo.com https://collector.leadinfo.net https://collector4.leadinfo.net https://cdn.ldnfrpl.com https://*.ads.linkedin.com https://app.vragen.ai https://dlf.vragen.ai;frame-src https://challenges.cloudflare.com https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com https://open.spotify.com;upgrade-insecure-requests"
+      },
+      "title": "Agenda | Dutch Laravel Foundation",
+      "h1": "Agenda",
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "height": 16445,
+      "hydrated": true,
+      "brokenImages": [],
+      "pendingImages": 0,
+      "fonts": [
+        "JetBrains Mono Variable 100 800",
+        "Mulish Variable 200 1000"
+      ],
+      "fontErrors": [],
+      "stylesheets": 3,
+      "csp": [],
+      "hot": false,
+      "elements": 624,
+      "problems": [],
+      "net": {
+        "requests": 44,
+        "localByType": {
+          "Document": {
+            "total": 1,
+            "ok": 1
+          },
+          "Stylesheet": {
+            "total": 2,
+            "ok": 2
+          },
+          "Script": {
+            "total": 9,
+            "ok": 9
+          },
+          "Image": {
+            "total": 27,
+            "ok": 27
+          },
+          "Font": {
+            "total": 2,
+            "ok": 2
+          },
+          "XHR": {
+            "total": 2,
+            "ok": 2
+          }
+        },
+        "stubbed": [
+          "https://challenges.cloudflare.com/turnstile/v0/api.js"
+        ],
+        "types": {
+          "Document": 1,
+          "Stylesheet": 2,
+          "Script": 10,
+          "Image": 27,
+          "Font": 2,
+          "XHR": 2
+        },
+        "badLocal": [],
+        "external": [
+          {
+            "url": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+            "status": 200
+          }
+        ]
+      }
+    },
+    "http /": {
+      "status": 200,
+      "location": null,
+      "cspHeader": true,
+      "ssr": true,
+      "h1InHtml": true,
+      "bytes": 78766
+    },
+    "http /agenda": {
+      "status": 200,
+      "location": null,
+      "cspHeader": true,
+      "ssr": true,
+      "h1InHtml": true,
+      "bytes": 64282
+    },
+    "http /lid-worden": {
+      "status": 200,
+      "location": null,
+      "cspHeader": true,
+      "ssr": true,
+      "h1InHtml": true,
+      "bytes": 71885
+    },
+    "http /become-member": {
+      "status": 301,
+      "location": "/lid-worden",
+      "cspHeader": true,
+      "ssr": false,
+      "h1InHtml": false,
+      "bytes": 290
+    }
+  },
+  "interactions": {
+    "desktop": {
+      "consent banner reject hides it": {
+        "shown": true,
+        "hiddenAfter": true
+      },
+      "dropdown opens on hover": {
+        "expanded": "true",
+        "links": [
+          "/wat-is-laravel",
+          "/cases",
+          "/kennis",
+          "/een-eigen-systeem-laten-bouwen-is-betaalbaarder-dan-je-denkt",
+          "/laravel-het-framework-dat-jouw-systeem-op-maat-tot-een-succes-maakt",
+          "/aanbestedingen"
+        ]
+      },
+      "escape closes dropdown": true,
+      "dropdown -> first link": {
+        "arrived": true,
+        "path": "/wat-is-laravel",
+        "h1": "Wat is Laravel?",
+        "clientSideVisit": true,
+        "overflow": 0
+      },
+      "nav -> /agenda": {
+        "arrived": true,
+        "path": "/agenda",
+        "h1": "Agenda",
+        "clientSideVisit": true,
+        "overflow": 0
+      },
+      "nav -> /lid-worden": {
+        "arrived": true,
+        "path": "/lid-worden",
+        "h1": "Word lid van de Dutch Laravel Foundation en geniet van veel voordelen",
+        "clientSideVisit": true,
+        "overflow": 0
+      },
+      "history back": {
+        "arrived": true,
+        "path": "/agenda",
+        "h1": "Agenda",
+        "clientSideVisit": true,
+        "overflow": 0
+      },
+      "header hides on scroll down and returns on scroll up": {
+        "hiddenAfterDown": true,
+        "visibleAfterUp": true
+      },
+      "problems": [],
+      "net": {
+        "requests": 92,
+        "localByType": {
+          "Document": {
+            "total": 1,
+            "ok": 1
+          },
+          "Stylesheet": {
+            "total": 2,
+            "ok": 2
+          },
+          "Script": {
+            "total": 22,
+            "ok": 22
+          },
+          "Image": {
+            "total": 59,
+            "ok": 59
+          },
+          "Font": {
+            "total": 3,
+            "ok": 3
+          },
+          "XHR": {
+            "total": 4,
+            "ok": 4
+          }
+        },
+        "stubbed": [
+          "https://challenges.cloudflare.com/turnstile/v0/api.js"
+        ],
+        "types": {
+          "Document": 1,
+          "Stylesheet": 2,
+          "Script": 23,
+          "Image": 59,
+          "Font": 3,
+          "XHR": 4
+        },
+        "badLocal": [],
+        "external": [
+          {
+            "url": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+            "status": 200
+          }
+        ]
+      },
+      "csp": [],
+      "lid-worden form: client validation blocks empty submit": {
+        "fields": 10,
+        "invalid": 4,
+        "button": "VERSTUREN",
+        "posts": 0,
+        "path": "/lid-worden"
+      },
+      "/become-member redirect": {
+        "path": "/lid-worden",
+        "status": 200,
+        "h1": "Word lid van de Dutch Laravel Foundation en geniet van veel voordelen"
+      },
+      "form+redirect problems": []
+    },
+    "mobile": {
+      "consent banner reject hides it": {
+        "shown": true,
+        "hiddenAfter": true
+      },
+      "open menu": {
+        "expanded": "true",
+        "dialog": true,
+        "mainInert": true,
+        "focus": "Menu sluiten"
+      },
+      "escape closes menu and restores focus": {
+        "closed": true,
+        "focus": "Menu openen"
+      },
+      "submenu opens": [
+        "/wat-is-laravel",
+        "/cases",
+        "/kennis",
+        "/een-eigen-systeem-laten-bouwen-is-betaalbaarder-dan-je-denkt",
+        "/laravel-het-framework-dat-jouw-systeem-op-maat-tot-een-succes-maakt",
+        "/aanbestedingen"
+      ],
+      "menu -> first submenu link": {
+        "arrived": true,
+        "path": "/wat-is-laravel",
+        "h1": "Wat is Laravel?",
+        "clientSideVisit": true,
+        "overflow": 0,
+        "menuClosed": true
+      },
+      "menu -> /agenda": {
+        "arrived": true,
+        "path": "/agenda",
+        "h1": "Agenda",
+        "clientSideVisit": true,
+        "overflow": 0,
+        "menuClosed": true
+      },
+      "menu -> /lid-worden": {
+        "arrived": true,
+        "path": "/lid-worden",
+        "h1": "Word lid van de Dutch Laravel Foundation en geniet van veel voordelen",
+        "clientSideVisit": true,
+        "overflow": 0,
+        "menuClosed": true
+      },
+      "history back": {
+        "arrived": true,
+        "path": "/agenda",
+        "h1": "Agenda",
+        "clientSideVisit": true,
+        "overflow": 0
+      },
+      "header hides on scroll down and returns on scroll up": {
+        "hiddenAfterDown": true,
+        "visibleAfterUp": true
+      },
+      "problems": [],
+      "net": {
+        "requests": 69,
+        "localByType": {
+          "Document": {
+            "total": 1,
+            "ok": 1
+          },
+          "Stylesheet": {
+            "total": 2,
+            "ok": 2
+          },
+          "Script": {
+            "total": 22,
+            "ok": 22
+          },
+          "Image": {
+            "total": 38,
+            "ok": 38
+          },
+          "Font": {
+            "total": 3,
+            "ok": 3
+          },
+          "XHR": {
+            "total": 3,
+            "ok": 3
+          }
+        },
+        "stubbed": [],
+        "types": {
+          "Document": 1,
+          "Stylesheet": 2,
+          "Script": 22,
+          "Image": 38,
+          "Font": 3,
+          "XHR": 3
+        },
+        "badLocal": [],
+        "external": []
+      },
+      "csp": [],
+      "lid-worden form: client validation blocks empty submit": {
+        "fields": 10,
+        "invalid": 4,
+        "button": "VERSTUREN",
+        "posts": 0,
+        "path": "/lid-worden"
+      },
+      "/become-member redirect": {
+        "path": "/lid-worden",
+        "status": 200,
+        "h1": "Word lid van de Dutch Laravel Foundation en geniet van veel voordelen"
+      },
+      "form+redirect problems": []
+    }
+  },
+  "commit": "c1ae4ccc50dd1a49267d6bad744c5837418df6a7"
+}

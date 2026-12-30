@@ -1,0 +1,14 @@
+commit: 6c89a1eed1be264b8d1a40f1d8a407950de23697
+composer.lock sha256: fb6b9763f5a71c0f202f2d67e031e2365c7e6bf7206614f754df574587763523
+package-lock.json sha256: 9f4a5ca2b6de4dd5ff36c0ada0ab241feaf003fbadf3b1238aeee312639b545d
+$ bun run test
+
+$ bun test --path-ignore-patterns='vendor/**'
+bun test v1.4.2 (744846f84)
+
+ 53 pass
+ 0 fail
+ 157 expect() calls
+Ran 53 tests across 8 files. [564.00ms]
+
+exit code: 0

@@ -1,0 +1,144 @@
+commit: c1ae4ccc50dd1a49267d6bad744c5837418df6a7
+composer.lock sha256: cd94eb70d3942497436fa92c3ab6ee4fb6f9ce93ab74711572ea3d8656ec5a80
+package-lock.json sha256: 4677e8d10754365a4b92a1c4b3e5adae2636005292953993618b02a750a3dda1
+$ bun run build
+
+$ vite build && vite build --ssr
+vite v8.3.4 building client environment for production...
+transforming...
+✓ 931 modules transformed.
+rendering chunks...
+computing gzip size...
+public/build/assets/check-DvRZu9HR.svg                                  0.86 kB │ gzip:   0.50 kB
+public/build/manifest.json                                             21.31 kB │ gzip:   2.56 kB
+public/build/assets/playfair-display-latin-700-normal-CuDiGg7c.woff2   23.22 kB
+public/build/assets/mulish-latin-wght-normal-WL5YNY-W.woff2            29.96 kB
+public/build/assets/mulish-latin-wght-italic-vAvRajq4.woff2            32.26 kB
+public/build/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2    40.40 kB
+public/build/assets/fonts-8qOJY8pp.css                                  0.75 kB │ gzip:   0.27 kB
+public/build/assets/syntax-highlighting-DdKuH37F.css                    1.06 kB │ gzip:   0.44 kB
+public/build/assets/tailwind-DphTDduk.css                             199.28 kB │ gzip:  33.11 kB
+public/build/assets/DirectionContext-CLEfG3ij.js                        0.20 kB │ gzip:   0.17 kB
+public/build/assets/useControlled-Bq2hVJpj.js                           0.29 kB │ gzip:   0.24 kB
+public/build/assets/Breadcrumb-C090q_D2.js                              0.47 kB │ gzip:   0.26 kB
+public/build/assets/EditorialMeta--kahJWKo.js                           0.49 kB │ gzip:   0.29 kB
+public/build/assets/useTimeout-CEOaacnY.js                              0.56 kB │ gzip:   0.32 kB
+public/build/assets/rolldown-runtime-WkwZ5CU-.js                        0.59 kB │ gzip:   0.36 kB
+public/build/assets/CommunityImage-CvbgACih.js                          0.60 kB │ gzip:   0.41 kB
+public/build/assets/useSyntaxHighlighting-BwaU3hZN.js                   0.67 kB │ gzip:   0.40 kB
+public/build/assets/Default-DTbM_OUa.js                                 0.68 kB │ gzip:   0.37 kB
+public/build/assets/InsightsIndex-Ct39wvoa.js                           0.73 kB │ gzip:   0.47 kB
+public/build/assets/KnowledgeIndex-CjtnXy1F.js                          0.77 kB │ gzip:   0.50 kB
+public/build/assets/Media-O0TCcDvv.js                                   0.81 kB │ gzip:   0.47 kB
+public/build/assets/KnowledgeShow-D0w7N4ux.js                           0.84 kB │ gzip:   0.45 kB
+public/build/assets/InsightsShow-Bbw6T3iM.js                            0.93 kB │ gzip:   0.49 kB
+public/build/assets/Thanks-L9QzKypT.js                                  1.05 kB │ gzip:   0.52 kB
+public/build/assets/Newsletter-Dw51FB0V.js                              1.07 kB │ gzip:   0.45 kB
+public/build/assets/ProgressiveImage-BUOFerGL.js                        1.11 kB │ gzip:   0.63 kB
+public/build/assets/shadowDom-CYBAyhA8.js                               1.32 kB │ gzip:   0.75 kB
+public/build/assets/PrivacyStatement-Du41sGTM.js                        1.34 kB │ gzip:   0.59 kB
+public/build/assets/format-Cncg1Th6.js                                  1.53 kB │ gzip:   0.75 kB
+public/build/assets/Error-B9N8d-D_.js                                   1.54 kB │ gzip:   0.74 kB
+public/build/assets/vragen-ai-search-B5s9NJcO.js                        1.60 kB │ gzip:   0.79 kB
+public/build/assets/ContentBlocks-C8LTDpjw.js                           1.70 kB │ gzip:   0.77 kB
+public/build/assets/deferred-third-parties-DAsarZSY.js                  1.78 kB │ gzip:   0.81 kB
+public/build/assets/CasesShow-CbWsRlJD.js                               2.11 kB │ gzip:   0.81 kB
+public/build/assets/Contact-Bmixjfx3.js                                 2.29 kB │ gzip:   0.98 kB
+public/build/assets/CasesIndex-p_Jz_C1V.js                              2.45 kB │ gzip:   0.93 kB
+public/build/assets/CommunityContentBlocks-Ci7cGlrw.js                  2.47 kB │ gzip:   1.07 kB
+public/build/assets/EventsShow-Dy65gjwk.js                              2.61 kB │ gzip:   1.05 kB
+public/build/assets/composite-DVk_wU-k.js                               2.92 kB │ gzip:   1.13 kB
+public/build/assets/PodcastsIndex-CXoDbnEU.js                           3.08 kB │ gzip:   1.10 kB
+public/build/assets/InternshipsIndex-ZkPEvecF.js                        3.19 kB │ gzip:   1.33 kB
+public/build/assets/Larabelles-DOjjR30w.js                              3.34 kB │ gzip:   1.51 kB
+public/build/assets/Authors-Dq8wyBro.js                                 3.39 kB │ gzip:   1.02 kB
+public/build/assets/FormSuccess-DDgFjfY-.js                             3.82 kB │ gzip:   1.37 kB
+public/build/assets/Input-DkAz6qLF.js                                   4.15 kB │ gzip:   1.85 kB
+public/build/assets/EventsIndex-CfctyWsH.js                             4.20 kB │ gzip:   1.39 kB
+public/build/assets/InternshipsShow-DdMLthFy.js                         4.33 kB │ gzip:   1.28 kB
+public/build/assets/ArticleIndex-CBhFH_Y2.js                            4.67 kB │ gzip:   1.69 kB
+public/build/assets/MembersIndex-DOjcMqJH.js                            6.02 kB │ gzip:   2.26 kB
+public/build/assets/WhatIsLaravel-DMKhpsa-.js                           6.08 kB │ gzip:   2.05 kB
+public/build/assets/FrameworkLanding-Bx3biV6F.js                        6.26 kB │ gzip:   2.57 kB
+public/build/assets/ArticleHero-f184_g-R.js                             6.41 kB │ gzip:   2.57 kB
+public/build/assets/GeneralLanding-BjGRjmvk.js                          7.33 kB │ gzip:   2.77 kB
+public/build/assets/MembersShow-CJUb_B9v.js                             8.77 kB │ gzip:   2.35 kB
+public/build/assets/DirectoryCards-QQ1ImzDZ.js                         11.00 kB │ gzip:   3.87 kB
+public/build/assets/Home-Dbk7Poyh.js                                   11.40 kB │ gzip:   3.25 kB
+public/build/assets/TenderLanding-CW6Va52U.js                          11.80 kB │ gzip:   4.38 kB
+public/build/assets/About-Dt1Onm1U.js                                  14.00 kB │ gzip:   3.80 kB
+public/build/assets/SalesFunnel-CBG3tYbK.js                            15.45 kB │ gzip:   5.08 kB
+public/build/assets/PodcastsShow-BaxV6e61.js                           19.55 kB │ gzip:   7.48 kB
+public/build/assets/EducationLanding-Dv5D40qd.js                       24.37 kB │ gzip:   7.17 kB
+public/build/assets/public-pages-react-BA91fzc3.js                     24.51 kB │ gzip:   7.20 kB
+public/build/assets/useOpenInteractionType-5sH3r9qH.js                 45.12 kB │ gzip:  15.48 kB
+public/build/assets/app-6NLGu-Jd.js                                    54.81 kB │ gzip:  16.94 kB
+public/build/assets/BecomeMember-CETsCmh_.js                           57.80 kB │ gzip:  20.15 kB
+public/build/assets/syntax-highlighting-BwRKwj8P.js                    66.12 kB │ gzip:  22.14 kB
+public/build/assets/DlfButton-Bw2lv0tz.js                             373.61 kB │ gzip: 116.88 kB
+
+✓ built in 2.05s
+Inertia SSR entry: resources/js/ssr.tsx
+vite v8.3.4 building ssr environment for production...
+transforming...
+✓ 106 modules transformed.
+rendering chunks...
+computing gzip size...
+bootstrap/ssr/ssr-manifest.json                          10.94 kB │ gzip:  1.69 kB
+bootstrap/ssr/assets/useSyntaxHighlighting-BLT-sFSA.js    0.57 kB │ gzip:  0.34 kB │ map:   1.06 kB
+bootstrap/ssr/assets/Breadcrumb-D2i_6Now.js               0.82 kB │ gzip:  0.41 kB │ map:   1.17 kB
+bootstrap/ssr/assets/EditorialMeta-BacXhR5e.js            0.88 kB │ gzip:  0.43 kB │ map:   1.27 kB
+bootstrap/ssr/assets/CommunityImage-BkkHarTi.js           1.01 kB │ gzip:  0.56 kB │ map:   1.88 kB
+bootstrap/ssr/assets/InsightsIndex-BgzjyUrh.js            1.10 kB │ gzip:  0.60 kB │ map:   1.90 kB
+bootstrap/ssr/assets/Default-C1YEYghL.js                  1.11 kB │ gzip:  0.51 kB │ map:   1.58 kB
+bootstrap/ssr/assets/KnowledgeIndex-DcZ_LoR6.js           1.14 kB │ gzip:  0.63 kB │ map:   1.95 kB
+bootstrap/ssr/assets/syntax-highlighting-Dc7CxT4c.js      1.29 kB │ gzip:  0.48 kB │ map:   1.91 kB
+bootstrap/ssr/assets/Media-DDBYbrdL.js                    1.36 kB │ gzip:  0.61 kB │ map:   2.57 kB
+bootstrap/ssr/assets/KnowledgeShow-Bqa5hjDJ.js            1.50 kB │ gzip:  0.63 kB │ map:   2.48 kB
+bootstrap/ssr/assets/Thanks-Dp-2xLug.js                   1.61 kB │ gzip:  0.67 kB │ map:   2.39 kB
+bootstrap/ssr/assets/InsightsShow-BaevBrzL.js             1.64 kB │ gzip:  0.66 kB │ map:   2.70 kB
+bootstrap/ssr/assets/Newsletter-09lhbyF4.js               1.84 kB │ gzip:  0.66 kB │ map:   2.61 kB
+bootstrap/ssr/assets/format-BWHxbbep.js                   2.35 kB │ gzip:  1.01 kB │ map:   5.06 kB
+bootstrap/ssr/assets/Error-BIpYiJOR.js                    2.35 kB │ gzip:  0.97 kB │ map:   3.71 kB
+bootstrap/ssr/assets/ProgressiveImage-CW_ZHk3G.js         2.38 kB │ gzip:  0.88 kB │ map:   4.90 kB
+bootstrap/ssr/assets/PrivacyStatement-EMMeLyBj.js         2.40 kB │ gzip:  0.85 kB │ map:   4.02 kB
+bootstrap/ssr/assets/ContentBlocks-CH1sEEfa.js            2.62 kB │ gzip:  1.03 kB │ map:   4.28 kB
+bootstrap/ssr/assets/vragen-ai-search-YlDngpM0.js         2.65 kB │ gzip:  1.10 kB │ map:   5.24 kB
+bootstrap/ssr/assets/deferred-third-parties-CvxbrHG8.js   3.38 kB │ gzip:  1.09 kB │ map:   6.65 kB
+bootstrap/ssr/assets/CasesShow-CKrhQwP4.js                3.43 kB │ gzip:  1.10 kB │ map:   5.76 kB
+bootstrap/ssr/assets/CommunityContentBlocks-DDZyIVyO.js   3.69 kB │ gzip:  1.36 kB │ map:   6.43 kB
+bootstrap/ssr/assets/Contact-CtlOox_i.js                  3.70 kB │ gzip:  1.30 kB │ map:   6.49 kB
+bootstrap/ssr/assets/CasesIndex-FZUB4MJS.js               3.96 kB │ gzip:  1.26 kB │ map:   7.18 kB
+bootstrap/ssr/assets/EventsShow-DxbCLNr0.js               4.29 kB │ gzip:  1.38 kB │ map:   6.73 kB
+bootstrap/ssr/ssr.js                                      4.51 kB │ gzip:  1.25 kB │ map:   1.38 kB
+bootstrap/ssr/assets/PodcastsIndex-BOqajI-S.js            5.01 kB │ gzip:  1.50 kB │ map:   9.91 kB
+bootstrap/ssr/assets/Authors-DNDVukq8.js                  5.38 kB │ gzip:  1.37 kB │ map:  10.46 kB
+bootstrap/ssr/assets/Larabelles-DdjfgB4L.js               5.38 kB │ gzip:  1.96 kB │ map:   9.89 kB
+bootstrap/ssr/assets/InternshipsIndex-WES5_ekt.js         5.41 kB │ gzip:  1.77 kB │ map:  10.67 kB
+bootstrap/ssr/assets/DirectoryCards-CNU8HcbE.js           5.74 kB │ gzip:  1.48 kB │ map:  10.22 kB
+bootstrap/ssr/assets/DlfButton-PQYfpNbX.js                6.45 kB │ gzip:  2.05 kB │ map:  14.77 kB
+bootstrap/ssr/assets/FormSuccess-CZvb3Y2M.js              6.52 kB │ gzip:  1.85 kB │ map:  13.12 kB
+bootstrap/ssr/assets/EventsIndex-DdzC2Jv0.js              6.57 kB │ gzip:  1.82 kB │ map:  11.75 kB
+bootstrap/ssr/assets/InternshipsShow-C8VWnyML.js          7.06 kB │ gzip:  1.73 kB │ map:  13.83 kB
+bootstrap/ssr/assets/FrameworkLanding-BkbL9aK1.js         8.14 kB │ gzip:  2.92 kB │ map:  12.07 kB
+bootstrap/ssr/assets/ArticleIndex-DwQPQxIY.js             8.21 kB │ gzip:  2.28 kB │ map:  16.91 kB
+bootstrap/ssr/assets/WhatIsLaravel-D3WSRm1z.js            8.54 kB │ gzip:  2.47 kB │ map:  12.81 kB
+bootstrap/ssr/assets/PodcastsShow-DGOJBo09.js             9.25 kB │ gzip:  3.05 kB │ map:  16.63 kB
+bootstrap/ssr/assets/GeneralLanding-DejUKDR2.js           9.75 kB │ gzip:  3.21 kB │ map:  14.68 kB
+bootstrap/ssr/assets/MembersIndex-C3ouPQz9.js             9.95 kB │ gzip:  2.95 kB │ map:  17.99 kB
+bootstrap/ssr/assets/ArticleHero-DFsHAEvH.js             11.09 kB │ gzip:  3.50 kB │ map:  22.86 kB
+bootstrap/ssr/assets/MembersShow-ivMjMt-5.js             14.04 kB │ gzip:  2.98 kB │ map:  25.76 kB
+bootstrap/ssr/assets/TenderLanding-GjACyz1c.js           14.90 kB │ gzip:  4.88 kB │ map:  22.31 kB
+bootstrap/ssr/assets/BecomeMember-C_b7H5_Z.js            16.04 kB │ gzip:  3.95 kB │ map:  24.12 kB
+bootstrap/ssr/assets/Home-P93YXQ3G.js                    18.19 kB │ gzip:  4.29 kB │ map:  33.26 kB
+bootstrap/ssr/assets/About-B1UXS_YG.js                   19.20 kB │ gzip:  4.36 kB │ map:  29.91 kB
+bootstrap/ssr/assets/SalesFunnel-B7MLqulE.js             24.60 kB │ gzip:  6.36 kB │ map:  46.41 kB
+bootstrap/ssr/assets/EducationLanding-BGeZZSd7.js        30.78 kB │ gzip:  7.96 kB │ map:  47.74 kB
+bootstrap/ssr/assets/public-pages-react-RFBHTJc7.js      34.74 kB │ gzip:  8.66 kB │ map:  59.83 kB
+bootstrap/ssr/assets/site-DRgnyIFE.js                    55.37 kB │ gzip: 12.70 kB │ map: 114.29 kB
+
+[plugin @inertiajs/vite] [SOURCEMAP_BROKEN] Sourcemap is likely to be incorrect: a plugin (@inertiajs/vite) was used to transform files, but didn't generate a sourcemap for the transformation. Consult the plugin documentation for help: https://rolldown.rs/guide/troubleshooting#warning-sourcemap-is-likely-to-be-incorrect
+
+✓ built in 395ms
+
+exit code: 0

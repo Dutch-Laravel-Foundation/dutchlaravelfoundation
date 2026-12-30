@@ -1,0 +1,166 @@
+commit: 6c89a1eed1be264b8d1a40f1d8a407950de23697
+composer.lock sha256: fb6b9763f5a71c0f202f2d67e031e2365c7e6bf7206614f754df574587763523
+package-lock.json sha256: 9f4a5ca2b6de4dd5ff36c0ada0ab241feaf003fbadf3b1238aeee312639b545d
+$ composer analyse
+
+Note: Using configuration file /tmp/iso-updated/phpstan.neon.
+/tmp/iso-updated/app/Console/Commands/WarmResponseCache.php
+/tmp/iso-updated/app/Content/Community/CommunityDataMapper.php
+/tmp/iso-updated/app/Content/Community/CommunityRepository.php
+/tmp/iso-updated/app/Content/Community/StatamicCommunityRepository.php
+/tmp/iso-updated/app/Content/Editorial/EditorialDataMapper.php
+/tmp/iso-updated/app/Content/Editorial/EditorialRepository.php
+/tmp/iso-updated/app/Content/Editorial/StatamicEditorialRepository.php
+/tmp/iso-updated/app/Content/Exceptions/GraphqlQueryFailed.php
+/tmp/iso-updated/app/Content/Forms/FormDefinitionDataMapper.php
+/tmp/iso-updated/app/Content/Forms/FormsRepository.php
+/tmp/iso-updated/app/Content/Forms/StatamicFormsRepository.php
+/tmp/iso-updated/app/Content/Graphql/GraphqlClient.php
+/tmp/iso-updated/app/Content/Graphql/StatamicGraphqlClient.php
+/tmp/iso-updated/app/Content/Home/HomeDataMapper.php
+/tmp/iso-updated/app/Content/Home/HomeRepository.php
+/tmp/iso-updated/app/Content/Home/StatamicHomeRepository.php
+/tmp/iso-updated/app/Content/Mappers/HomePageDataMapper.php
+/tmp/iso-updated/app/Content/PublicPages/PublicPageDataMapper.php
+/tmp/iso-updated/app/Content/PublicPages/PublicPageRepository.php
+/tmp/iso-updated/app/Content/PublicPages/StatamicPublicPageRepository.php
+/tmp/iso-updated/app/Content/Repositories/PageRepository.php
+/tmp/iso-updated/app/Content/Repositories/StatamicPageRepository.php
+/tmp/iso-updated/app/Content/SiteShell/SiteShellDataMapper.php
+/tmp/iso-updated/app/Content/SiteShell/SiteShellRepository.php
+/tmp/iso-updated/app/Content/SiteShell/StatamicSiteShellRepository.php
+/tmp/iso-updated/app/ContentSecurityPolicy.php
+/tmp/iso-updated/app/Data/Community/AssetData.php
+/tmp/iso-updated/app/Data/Community/CallToActionData.php
+/tmp/iso-updated/app/Data/Community/CaseCardData.php
+/tmp/iso-updated/app/Data/Community/CaseData.php
+/tmp/iso-updated/app/Data/Community/CaseIndexData.php
+/tmp/iso-updated/app/Data/Community/ClientData.php
+/tmp/iso-updated/app/Data/Community/ContentBlockData.php
+/tmp/iso-updated/app/Data/Community/ContentColumnsData.php
+/tmp/iso-updated/app/Data/Community/InternshipCardData.php
+/tmp/iso-updated/app/Data/Community/InternshipContactData.php
+/tmp/iso-updated/app/Data/Community/InternshipData.php
+/tmp/iso-updated/app/Data/Community/InternshipFiltersData.php
+/tmp/iso-updated/app/Data/Community/InternshipIndexData.php
+/tmp/iso-updated/app/Data/Community/LarabellesData.php
+/tmp/iso-updated/app/Data/Community/LinkData.php
+/tmp/iso-updated/app/Data/Community/MemberData.php
+/tmp/iso-updated/app/Data/Community/MemberFiltersData.php
+/tmp/iso-updated/app/Data/Community/MemberIndexData.php
+/tmp/iso-updated/app/Data/Community/MemberSummaryData.php
+/tmp/iso-updated/app/Data/Community/PageData.php
+/tmp/iso-updated/app/Data/Editorial/ArticleCardData.php
+/tmp/iso-updated/app/Data/Editorial/ArticleIndexData.php
+/tmp/iso-updated/app/Data/Editorial/AssetData.php
+/tmp/iso-updated/app/Data/Editorial/AuthorData.php
+/tmp/iso-updated/app/Data/Editorial/CallToActionData.php
+/tmp/iso-updated/app/Data/Editorial/ContentBlockData.php
+/tmp/iso-updated/app/Data/Editorial/EventCardData.php
+/tmp/iso-updated/app/Data/Editorial/EventData.php
+/tmp/iso-updated/app/Data/Editorial/EventIndexData.php
+/tmp/iso-updated/app/Data/Editorial/InsightData.php
+/tmp/iso-updated/app/Data/Editorial/KnowledgeData.php
+/tmp/iso-updated/app/Data/Editorial/LinkData.php
+/tmp/iso-updated/app/Data/Editorial/PaginationData.php
+/tmp/iso-updated/app/Data/Editorial/PodcastCardData.php
+/tmp/iso-updated/app/Data/Editorial/PodcastData.php
+/tmp/iso-updated/app/Data/Editorial/PodcastIndexData.php
+/tmp/iso-updated/app/Data/Forms/AcquisitionPageData.php
+/tmp/iso-updated/app/Data/Forms/FormDefinitionData.php
+/tmp/iso-updated/app/Data/Forms/FormFieldData.php
+/tmp/iso-updated/app/Data/Forms/FormSubmissionStateData.php
+/tmp/iso-updated/app/Data/Home/AssetData.php
+/tmp/iso-updated/app/Data/Home/ClientData.php
+/tmp/iso-updated/app/Data/Home/ContentCardData.php
+/tmp/iso-updated/app/Data/Home/HomeData.php
+/tmp/iso-updated/app/Data/Home/PartnerData.php
+/tmp/iso-updated/app/Data/Pages/HomePageData.php
+/tmp/iso-updated/app/Data/PublicPages/ActionData.php
+/tmp/iso-updated/app/Data/PublicPages/AssetData.php
+/tmp/iso-updated/app/Data/PublicPages/BoardMemberData.php
+/tmp/iso-updated/app/Data/PublicPages/CallToActionData.php
+/tmp/iso-updated/app/Data/PublicPages/CardData.php
+/tmp/iso-updated/app/Data/PublicPages/ContentBlockData.php
+/tmp/iso-updated/app/Data/PublicPages/FeatureData.php
+/tmp/iso-updated/app/Data/PublicPages/FoundingPartnerData.php
+/tmp/iso-updated/app/Data/PublicPages/LandingCaseData.php
+/tmp/iso-updated/app/Data/PublicPages/LinkData.php
+/tmp/iso-updated/app/Data/PublicPages/LogoData.php
+/tmp/iso-updated/app/Data/PublicPages/PricingPlanData.php
+/tmp/iso-updated/app/Data/PublicPages/PublicPageData.php
+/tmp/iso-updated/app/Data/PublicPages/PublicPageSupportData.php
+/tmp/iso-updated/app/Data/PublicPages/StatData.php
+/tmp/iso-updated/app/Data/SeoData.php
+/tmp/iso-updated/app/Data/SiteShell/AssetData.php
+/tmp/iso-updated/app/Data/SiteShell/CtaData.php
+/tmp/iso-updated/app/Data/SiteShell/FooterData.php
+/tmp/iso-updated/app/Data/SiteShell/LabeledValueData.php
+/tmp/iso-updated/app/Data/SiteShell/LinkData.php
+/tmp/iso-updated/app/Data/SiteShell/MemberData.php
+/tmp/iso-updated/app/Data/SiteShell/NavigationData.php
+/tmp/iso-updated/app/Data/SiteShell/NavigationItemData.php
+/tmp/iso-updated/app/Data/SiteShell/NewsletterFieldData.php
+/tmp/iso-updated/app/Data/SiteShell/NewsletterFormData.php
+/tmp/iso-updated/app/Data/SiteShell/OpenGraphData.php
+/tmp/iso-updated/app/Data/SiteShell/OrganizationData.php
+/tmp/iso-updated/app/Data/SiteShell/SiteData.php
+/tmp/iso-updated/app/Data/SiteShell/SiteShellData.php
+/tmp/iso-updated/app/Data/SiteShell/SocialData.php
+/tmp/iso-updated/app/Health/Checks/MailTransportCheck.php
+/tmp/iso-updated/app/Http/Controllers/AcquisitionPageController.php
+/tmp/iso-updated/app/Http/Controllers/Agents/LlmsController.php
+/tmp/iso-updated/app/Http/Controllers/Agents/RobotsController.php
+/tmp/iso-updated/app/Http/Controllers/CommunityPageController.php
+/tmp/iso-updated/app/Http/Controllers/Controller.php
+/tmp/iso-updated/app/Http/Controllers/EditorialPageController.php
+/tmp/iso-updated/app/Http/Controllers/ErrorPageController.php
+/tmp/iso-updated/app/Http/Controllers/OpenGraphImageController.php
+/tmp/iso-updated/app/Http/Controllers/PublicPageController.php
+/tmp/iso-updated/app/Http/Controllers/ReactPageController.php
+/tmp/iso-updated/app/Http/Controllers/SecurityTxtController.php
+/tmp/iso-updated/app/Http/Middleware/AddDiscoveryHeaders.php
+/tmp/iso-updated/app/Http/Middleware/AddPublicContentSecurityPolicyHeaders.php
+/tmp/iso-updated/app/Http/Middleware/CachePublicResponse.php
+/tmp/iso-updated/app/Http/Middleware/EnsureOhDearHealthEndpointIsProduction.php
+/tmp/iso-updated/app/Http/Middleware/HandleInertiaRequests.php
+/tmp/iso-updated/app/Http/Middleware/RedirectToCanonicalHost.php
+/tmp/iso-updated/app/Http/Middleware/ServeMarkdown.php
+/tmp/iso-updated/app/Listeners/InvalidatePublicResponseCache.php
+/tmp/iso-updated/app/Listeners/UnpublishInternshipsWithoutMember.php
+/tmp/iso-updated/app/Models/User.php
+/tmp/iso-updated/app/Modifiers/MainTemplatePart.php
+/tmp/iso-updated/app/Modifiers/ProgressiveMedia.php
+/tmp/iso-updated/app/Modifiers/RemoveEmpty.php
+/tmp/iso-updated/app/Providers/AppServiceProvider.php
+/tmp/iso-updated/app/Providers/AuthServiceProvider.php
+/tmp/iso-updated/app/Providers/BroadcastServiceProvider.php
+/tmp/iso-updated/app/Providers/EventServiceProvider.php
+/tmp/iso-updated/app/Providers/RouteServiceProvider.php
+/tmp/iso-updated/app/Providers/TypeScriptTransformerServiceProvider.php
+/tmp/iso-updated/app/ResponseCache/CspNonceReplacer.php
+/tmp/iso-updated/app/ResponseCache/InertiaRequestHasher.php
+/tmp/iso-updated/app/ResponseCache/PublicResponseCacheProfile.php
+/tmp/iso-updated/app/ResponseCache/PublicResponseCacheTags.php
+/tmp/iso-updated/app/ResponseCache/SetCookieHeaderReplacer.php
+/tmp/iso-updated/app/Services/Agents/EntryMarkdownRenderer.php
+/tmp/iso-updated/app/Services/Seo/OpenGraphCard.php
+/tmp/iso-updated/app/Services/Seo/OpenGraphImage.php
+/tmp/iso-updated/app/Services/Seo/SeoMetadata.php
+/tmp/iso-updated/app/Support/ViteNonceGenerator.php
+/tmp/iso-updated/app/Tags/CspNonce.php
+/tmp/iso-updated/app/Tags/SeoMetadata.php
+Running PHPStan\Rules\Traits\NotAnalysedTraitRule on the collected data
+Running PHPStan\Rules\Methods\MethodCallWithPossiblyRenamedNamedArgumentRule on the collected data
+Running PHPStan\Rules\DeadCode\CallToFunctionStatementWithoutImpurePointsRule on the collected data
+Running PHPStan\Rules\DeadCode\CallToMethodStatementWithoutImpurePointsRule on the collected data
+Running PHPStan\Rules\DeadCode\CallToConstructorStatementWithoutImpurePointsRule on the collected data
+Running PHPStan\Rules\DeadCode\CallToStaticMethodStatementWithoutImpurePointsRule on the collected data
+Running PHPStan\Rules\TooWideTypehints\TooWideTypeInOverridableMemberRule on the collected data
+Running PHPStan\Rules\Comparison\ConstantConditionInTraitRule on the collected data
+Running PHPStan\Rules\Comparison\FunctionCallConstantConditionRule on the collected data
+
+ [OK] No errors
+
+
+exit code: 0
