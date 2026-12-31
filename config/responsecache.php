@@ -91,6 +91,16 @@ return [
     'ignored_query_parameters' => [],
 
     /*
+     * Requests with these headers bypass the cache. The package default also
+     * lists X-Inertia, but InertiaRequestHasher gives Inertia visits their own
+     * cache entries, so they stay cacheable here.
+     */
+    'excluded_request_headers' => [
+        'X-Livewire',
+        'X-Livewire-Navigate',
+    ],
+
+    /*
      * The given class determines if a request should be cached.
      * By default all successful GET-requests will be cached.
      * You can provide your own by using the CacheProfile.

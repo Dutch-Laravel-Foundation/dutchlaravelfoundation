@@ -9,34 +9,34 @@
     },
     "type": "module",
     "devDependencies": {
-        "@inertiajs/vite": "^3.7.1",
+        "@inertiajs/vite": "^3.12.0",
         "@tailwindcss/forms": "^0.5.11",
-        "@tailwindcss/postcss": "^4.3.3",
-        "@types/node": "^26.6.3",
-        "@types/react": "^19.3.0",
+        "@tailwindcss/postcss": "^4.3.5",
+        "@types/node": "^26.6.12",
+        "@types/react": "^19.3.4",
         "@types/react-dom": "^19.3.0",
-        "@vitejs/plugin-react": "^6.1.1",
-        "laravel-vite-plugin": "^3.2.0",
-        "postcss": "^8.5.28",
-        "postcss-import": "^17.0.0",
-        "tailwindcss": "^4.3.3",
-        "typescript": "^7.0.2",
-        "vite": "^8.3.4",
+        "@vitejs/plugin-react": "^6.4.0",
+        "laravel-vite-plugin": "^3.2.2",
+        "postcss": "^8.5.35",
+        "postcss-import": "^17.0.1",
+        "tailwindcss": "^4.3.5",
+        "typescript": "^7.1.2",
+        "vite": "^8.4.5",
         "vite-plugin-run": "^0.9.1"
     },
     "dependencies": {
-        "@base-ui/react": "^1.8.0",
-        "@inertiajs/react": "^3.7.1",
+        "@base-ui/react": "^1.10.0",
+        "@inertiajs/react": "^3.12.0",
         "clsx": "^2.1.1",
         "headroom.js": "^0.12.0",
-        "highlight.js": "^11.12.0",
-        "react": "^19.3.0",
-        "react-dom": "^19.3.0",
-        "tailwind-merge": "^3.7.0"
+        "highlight.js": "^11.13.0",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
+        "tailwind-merge": "^3.7.3"
     },
     "overrides": {
         "vite-plugin-run": {
-            "minimatch": "11.0.1"
+            "minimatch": "11.0.25"
         }
     }
 }
