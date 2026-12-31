@@ -1,8 +1,0 @@
-commit: c1ae4ccc50dd1a49267d6bad744c5837418df6a7
-composer.lock sha256: cd94eb70d3942497436fa92c3ab6ee4fb6f9ce93ab74711572ea3d8656ec5a80
-package-lock.json sha256: 4677e8d10754365a4b92a1c4b3e5adae2636005292953993618b02a750a3dda1
-$ bun run typecheck
-
-$ tsc --noEmit
-
-exit code: 0
