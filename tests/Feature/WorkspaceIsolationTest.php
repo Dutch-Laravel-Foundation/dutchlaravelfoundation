@@ -8,6 +8,7 @@ use Statamic\Facades\Entry;
 
 it('uses isolated in-memory services regardless of local credentials', function () {
     expect(app()->environment())->toBe('testing');
+    expect(config('app.name'))->toBe('Dutch Laravel Foundation');
     expect(config('database.default'))->toBe('sqlite');
     expect(config('database.connections.sqlite.database'))->toBe(':memory:');
     expect(config('database.connections.sqlite.url'))->toBeEmpty();

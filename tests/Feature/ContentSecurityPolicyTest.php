@@ -5,8 +5,23 @@ use App\ContentSecurityPolicy;
 use Illuminate\Foundation\Vite;
 use Spatie\Csp\Policy;
 
-beforeEach(function () {
-    config(['csp.enabled_while_hot_reloading' => true]);
+test('public pages use built assets and an enforced policy while a dev server is running', function () {
+    $vite = $this->app->make(Vite::class);
+
+    expect($vite->hotFile())->not->toBe(public_path('hot'));
+    expect($vite->isRunningHot())->toBeFalse();
+    expect(config('csp.enabled_while_hot_reloading'))->toBeFalse();
+
+    $response = $this->get('/');
+    $manifest = json_decode((string) file_get_contents(public_path('build/manifest.json')), true, flags: JSON_THROW_ON_ERROR);
+
+    $response->assertOk()->assertHeader('Content-Security-Policy');
+
+    foreach (['resources/css/fonts.css', 'resources/css/tailwind.css', 'resources/js/app.tsx'] as $entry) {
+        $response->assertSee('/build/'.$manifest[$entry]['file'], escape: false);
+    }
+
+    $response->assertDontSee('/@vite/client', escape: false);
 });
 test('public html responses use an enforced content security policy', function () {
     $response = $this->get('/');
@@ -103,7 +118,7 @@ test('inline scripts and styles use the response nonce', function () {
     }
 });
 test('hot reloaded fonts use an independent stylesheet and allowed origin', function () {
-    config(['inertia.ssr.enabled' => false]);
+    config(['csp.enabled_while_hot_reloading' => true, 'inertia.ssr.enabled' => false]);
 
     $vite = $this->app->make(Vite::class);
     $originalHotFile = $vite->hotFile();

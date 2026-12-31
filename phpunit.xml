@@ -14,6 +14,9 @@
         </testsuite>
     </testsuites>
     <php>
+        <!-- Parallel workers do not inherit `php -d` options, so the limit is also set here. -->
+        <ini name="memory_limit" value="1G"/>
+        <server name="APP_NAME" value="Dutch Laravel Foundation" force="true"/>
         <server name="APP_ENV" value="testing" force="true"/>
         <server name="APP_DEBUG" value="true" force="true"/>
         <server name="INERTIA_SSR_ENABLED" value="false" force="true"/>
