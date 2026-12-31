@@ -23,15 +23,25 @@ The DLF website. Statamic CMS (flat-file content) with a React 19 / Inertia v3 p
 | --- | --- |
 | Install | `composer install`, `npm ci` |
 | Build client + SSR | `bun run build` |
-| Tests | `vendor/bin/pest --compact` (add a path or `--filter`) |
-| Parallel tests | `vendor/bin/pest --parallel --processes=4 --compact` |
-| Handoff check | `vendor/bin/pest --compact && bun run test && bun run typecheck` |
-| Full gate | `composer check` (Pint, PHPStan, Bun tests, typecheck, build, full Pest) |
+| Targeted tests | `composer test -- <path>` or `composer test -- --filter=<name>` |
+| Built assets and CSP | `composer test -- tests/Feature/ContentSecurityPolicyTest.php` |
 | Format PHP | `vendor/bin/pint --dirty` |
+| Bun tests, typecheck | `bun run test`, `bun run typecheck` |
+| Full gate (Hosted CI) | `.github/workflows/tests.yml`; `composer check` is the local equivalent, only on request |
 | Dependency audits | `composer audit:dependencies` |
 | Local dev server | `APP_PORT=8000 VITE_PORT=5173 composer dev` |
 
-Feature tests need a build (`public/build/manifest.json`). PHPStan uses a counted baseline in `phpstan-baseline.neon`; fix new errors, do not add them to the baseline.
+Feature tests need a build (`public/build/manifest.json`). They always use it and ignore `public/hot`, so leave that file in place. PHPStan uses a counted baseline in `phpstan-baseline.neon`; fix new errors, do not add them to the baseline.
+
+## Verification
+
+Local, before handoff. Keep it fast and targeted:
+
+1. `composer test -- <paths>` or `--filter` for the tests that cover your change and its callers. Confirm that the filter matched tests.
+2. `vendor/bin/pint --dirty` when PHP files changed.
+3. `bun run typecheck` and `bun run test`.
+
+Hosted CI (`.github/workflows/tests.yml`) runs on every pull request. It owns the full parallel Pest suite, Pint and PHPStan on the whole codebase, and the client and SSR build. Report these as pending CI, not as passed, until the workflow finishes.
 
 ## Boundaries
 
@@ -39,7 +49,7 @@ Feature tests need a build (`public/build/manifest.json`). PHPStan uses a counte
 - Tests run on in-memory SQLite and array drivers (`phpunit.xml`). Never point tests or scripts at production data, real form submissions or shared storage.
 - Never commit credentials, `.env`, local agent settings, test baselines or form submissions.
 - Do not deploy. Do not change dependencies without approval. Dependency changes follow `docs/dependency-policy.md`.
-- Run the handoff check yourself before you finish. Run Pint on changed PHP files.
+- Before handoff, run the local checks under Verification. Do not run the full Pest suite locally; Hosted CI owns it.
 
 ## UI and Layout Changes
 

@@ -82,7 +82,7 @@
         ],
         "lint": "@php vendor/bin/pint --test",
         "analyse": "@php -d opcache.enable_cli=0 vendor/bin/phpstan analyse --no-progress --debug",
-        "test": "@php vendor/bin/pest --compact",
+        "test": "@php -d memory_limit=1G vendor/bin/pest --compact",
         "audit:dependencies": [
             "@composer audit --locked --no-interaction",
             "npm audit --package-lock-only --ignore-scripts"

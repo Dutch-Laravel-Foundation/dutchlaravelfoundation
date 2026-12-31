@@ -21,12 +21,12 @@ The example environment uses SQLite, the log mailer and no response cache, so it
 | Command | Purpose |
 | --- | --- |
 | `APP_PORT=8000 VITE_PORT=5173 composer dev` | PHP server and Vite with SSR. Export both ports. `INERTIA_SSR_URL` defaults to `VITE_PORT + 1`. |
-| `composer test` | Full Pest suite. Append a path or `--filter` for a targeted run. |
+| `composer test -- <path>` | Targeted Pest run. `--filter=<name>` also works. Without arguments it runs the full suite. |
 | `composer test -- --parallel --processes=4` | Full Pest suite with four workers, as used in CI. |
 | `bun run test` / `bun run typecheck` | JavaScript tests and TypeScript. |
 | `composer lint` / `composer analyse` | Pint and PHPStan (level 5, counted baseline). |
 | `composer audit:dependencies` | Composer and npm advisory audits. |
-| `composer check` | Pint, PHPStan, Bun tests, typecheck, build and the full Pest suite. Audits stay separate. |
+| `composer check` | Pint, PHPStan, Bun tests, typecheck, build and the full Pest suite. CI runs the same checks, so this is optional locally. Audits stay separate. |
 
 Dependency updates follow the [dependency policy](docs/dependency-policy.md).
 
@@ -54,6 +54,13 @@ extension, baseline artifacts or authenticated GitHub CLI is needed for tests.
 
 Build assets before running feature tests. Do not rebuild assets while tests are
 running: Inertia tests use the build manifest to identify the current asset version.
+
+Tests always use the built assets and ignore `public/hot`, so they check the
+production CSP even while a dev server runs. To check only that, run
+`composer test -- tests/Feature/ContentSecurityPolicyTest.php`.
+
+Tests run with a 1 GB PHP memory limit, set in both `composer.json` and
+`phpunit.xml` because parallel workers do not inherit `php -d` options.
 
 Local form submissions use `storage/forms -> form-submissions`. Production
 deployment recreates that link to its shared forms directory. Test configuration
